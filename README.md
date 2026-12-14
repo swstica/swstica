@@ -2,16 +2,18 @@
 
 # Hi, I’m Swastika Yadav.
 
-**I write content, build tools and grow communities.**
+**I build tools for developers.**
 
-I’m a software engineer turned Developer Relations Engineer, based in India and France. I work on developer demos, docs and communities, lately with a focus on AI and hardware.
+I’m currently building in cybersecurity. I’ve built demos for AI and hardware, and I also write docs and tutorials and help developer communities grow. I’m a software engineer turned Developer Relations Engineer, based in India and France.
 
 [Portfolio ↗](https://swastikayadav.com/) · [Writing ↗](https://swastikayadav.com/writing) · [X ↗](https://x.com/swstica) · [LinkedIn ↗](https://www.linkedin.com/in/swastika15/)
 
 ## Selected work
 
-**[devrelScore ↗](https://devrelscore.com/)** · Side project\
-I built a tool that scores your DevRel from one link. It checks your site, docs, GitHub, X and Discord, and asks AI assistants whether they recommend you.
+**Current focus:** Cybersecurity
+
+**[devrelScore ↗](https://devrelscore.com/)** · Developer tool\
+I built devrelScore to score your DevRel from one link. It checks your site, docs, GitHub, X and Discord, and asks AI assistants whether they recommend you.
 
 **[libSQL ↗](https://github.com/tursodatabase/libsql)** · Open-source launch at Turso\
 I led the launch of the open-source SQLite fork, which earned 10k+ GitHub stars in under two years.
